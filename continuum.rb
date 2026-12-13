@@ -5,13 +5,13 @@
 class Continuum < Formula
   desc "Terminal-first context orchestration for AI-assisted development."
   homepage "https://github.com/simoneaveotti/continuum"
-  version "0.9.2"
+  version "0.9.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.2/ctx_0.9.2_darwin_amd64.tar.gz"
-      sha256 "354ab765f2d922a4685f23769e4a0cb358cb8b908b55acbd441ec83de09c5af5"
+      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.3/ctx_0.9.3_darwin_amd64.tar.gz"
+      sha256 "7b392549bcc3d9d8bfef4ed248e67ccc56168944d0caee93419864dc76cee571"
 
       define_method(:install) do
         bin.install "ctx"
@@ -19,8 +19,8 @@ class Continuum < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.2/ctx_0.9.2_darwin_arm64.tar.gz"
-      sha256 "4af2207bdbdb535060fb2b5d9e43a1cfed065b249c6ba1e082e233c7baa2cca7"
+      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.3/ctx_0.9.3_darwin_arm64.tar.gz"
+      sha256 "f1f83f369ada536622688d414589b63f58bed9df4e8a56e913203139fe5874e5"
 
       define_method(:install) do
         bin.install "ctx"
@@ -31,16 +31,16 @@ class Continuum < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.2/ctx_0.9.2_linux_amd64.tar.gz"
-      sha256 "b73dadb41f827f3d075c87f598ec0c83ffd1cd31e1d8c9c636665a4fbd861fec"
+      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.3/ctx_0.9.3_linux_amd64.tar.gz"
+      sha256 "2ff8350dcfe55e50daa284f546f23b3488b50bbab8743bbac9d7865eb34c47dd"
       define_method(:install) do
         bin.install "ctx"
         pkgshare.install "templates"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.2/ctx_0.9.2_linux_arm64.tar.gz"
-      sha256 "9ff73fe00fb8df250dfed7200f9f725aa30c6e5d403ad01a8edf374e064869d0"
+      url "https://github.com/simoneaveotti/continuum/releases/download/v0.9.3/ctx_0.9.3_linux_arm64.tar.gz"
+      sha256 "92e0cdee63f8805e4440ce0f2dc726e356b6b5b8b2d14397a3836e925294968b"
       define_method(:install) do
         bin.install "ctx"
         pkgshare.install "templates"
